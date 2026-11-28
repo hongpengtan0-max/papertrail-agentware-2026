@@ -1,0 +1,6 @@
+# Agent behavior
+The operator's CLI invocation starts the entire run. The program reads a named bundled RSS fixture or a local operator-selected JSON list, validates size and structure, sizes and checks fields, retains candidates with at least two fixed reliability signals, and ranks candidates with a local multinomial Naive Bayes ranker. The ranker learns smoothed word frequencies at startup from seven deliberately fictional English training examples. It cannot issue actions, alter paths, or write data. Keyword-only is a separate control, not an LLM baseline.
+
+A normal run inserts unseen paper IDs and a content-addressed digest in one transaction, then records complete output and the source hash. Output quotes the accepted fictional abstracts and carries their fixture URLs; URLs are never fetched. Replaying the same input with the same configuration adds no paper or digest rows. Changing ranking settings may create a separately ordered digest; the underlying paper IDs remain unique.
+
+Tools: standard-library XML reader, local SQLite transaction, append-only JSONL audit in the operator's sandbox. No LLM, cloud service, web client, messaging, publication, or payment tools. Ranked fictional data, not evidence of general real-world classification performance. The sandbox agent does not watch production feeds or automatically assess truth across sources.

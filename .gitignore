@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+run-data/
+.env
+.cache/
+.venv/
+*.onnx
+*.gguf
+*.sqlite3
+*.mp4
