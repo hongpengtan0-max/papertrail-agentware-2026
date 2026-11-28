@@ -1,0 +1,3 @@
+{"at":"2026-11-27T18:06:41.246755+00:00","run":"d88b29397e084e178b69a7dbebca8507","event":"trigger","source":"feed.xml","scope":"local sandbox research input","cost_usd":0}
+{"at":"2026-11-27T18:06:41.247083+00:00","run":"d88b29397e084e178b69a7dbebca8507","event":"read","sha256":"c5fc3de852196f163516d0087724c46b9a57f770175d7d7f25cc1dda9b08daab","candidates":2,"rejected":0,"cost_usd":0}
+{"at":"2026-11-27T18:06:41.247105+00:00","run":"d88b29397e084e178b69a7dbebca8507","event":"blocked","policy":"only sandbox SQLite results; external write denied"}
