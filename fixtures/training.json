@@ -1,0 +1,13 @@
+{
+  "relevant": [
+    "Software agents can restart from verified durable state; checkpoints preserve progress.",
+    "Durable checkpoints measure restart recovery after process failure.",
+    "Checkpoint recovery with durable state evaluated by a software study.",
+    "Audit trails improve trust in automated assistant tool calls."
+  ],
+  "irrelevant": [
+    "An outdoor lens durability test in steady rain compared several cameras.",
+    "Semiconductor catalog reviews budgets, prices and exhibition guides.",
+    "Checkpoint recovery and replay vocabulary included in a catalog for outdoor cameras and rain tests."
+  ]
+}

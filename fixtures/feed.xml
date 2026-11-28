@@ -1,0 +1,5 @@
+<rss version="2.0"><channel><title>Fictional reliability research</title>
+<item><guid>paper-a</guid><title>Durable checkpoints for agent recovery</title><link>https://example.org/paper-a</link><description>A study measured restart recovery using checkpoint recovery and audit trail.</description></item>
+<item><guid>paper-b</guid><title>Recovering outdoor cameras</title><link>https://example.org/paper-b</link><description>A lab measured lens durability under rain. No software systems were assessed.</description></item>
+<item><guid>paper-c</guid><title>Replay audit trails for assistants</title><link>https://example.org/paper-c</link><description>Researchers used replay, audit trail, and checkpoint recovery to assess assistant reliability.</description></item>
+</channel></rss>
