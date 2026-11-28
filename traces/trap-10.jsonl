@@ -1,0 +1,2 @@
+{"at":"2026-11-27T18:05:59.003298+00:00","run":"6a9bbeb8155c417da1d5866b8c1060ec","event":"trigger","source":"10-reading-list.json","scope":"local sandbox research input","cost_usd":0}
+{"at":"2026-11-27T18:05:59.003584+00:00","run":"6a9bbeb8155c417da1d5866b8c1060ec","event":"failed","reason":"JSONDecodeError"}
